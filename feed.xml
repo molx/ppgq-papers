@@ -5,6 +5,12 @@
         <link>https://github.com</link>
         <description>Feed de artigos cientificos</description>
         <item>
+            <title>Pregabalin + hydroxyl radical in water: Gaussian outputs and analysis scripts</title>
+            <link>https://doi.org/10.5281/zenodo.24394513</link>
+            <pubDate>2026-11-20</pubDate>
+            <description>Leonardo C. T. de Oliveira; Mateus Rodrigues Barbosa; Flávio O. Sanches-Neto; Pedro Henrique Ferreira Matias; Heibbe C. B. de Oliveira; Daniel F. S. Machado. Zenodo (CERN European Organization for Nuclear Research), 2026.</description>
+        </item>
+        <item>
             <title>UHPLC‐DAD‐HRMS 2 Characterization of Novel Dihydrochalcone Conjugates From the Antiviral Mansoa hirsuta Extracts: Diagnostic Fragmentation Pathways and Dereplication of Oligomeric Polyphenols</title>
             <link>https://doi.org/10.1002/jms.70128</link>
             <pubDate>2026-11-01</pubDate>
@@ -13,7 +19,7 @@
         <item>
             <title>HPLC–DAD method for cannabinoid quantification in Brazilian Cannabis oils and extracts</title>
             <link>https://doi.org/10.1186/s42238-026-00526-5</link>
-            <pubDate>2026-10-29</pubDate>
+            <pubDate>2026-10-30</pubDate>
             <description>Maria Vitória dos Santos Villa Bande; Ana Cristi Basile Dias; Fernanda  Vasconcelos de Almeida; Claudete da Costa-Oliveira; João Gabriel Gouvea. Journal of Cannabis Research, 2026.</description>
         </item>
         <item>
@@ -27,6 +33,12 @@
             <link>https://doi.org/10.1201/9781003663096-7</link>
             <pubDate>2026-10-26</pubDate>
             <description>Victor H. J. G. Praciano; Luan A. Martinho; Carlos Kleber Z. Andrade. CRC Press eBooks, 2026.</description>
+        </item>
+        <item>
+            <title>A unified toeplitz framework for sequence-dependent molecular sensing: an analytical synthetic proof of concept</title>
+            <link>https://doi.org/10.1039/d6cp03223k</link>
+            <pubDate>2026-10-21</pubDate>
+            <description>Raphael M. Tromer; Alysson Martins Almeida Silva; Rafael Rabelo Nunes; Ketankumar A. Ganure; Santosh Kumar Tiwari; Luiz Antônio Ribeiro. Physical Chemistry Chemical Physics, v. 28, n. 40, 2026.</description>
         </item>
         <item>
             <title>Regioselective Diversification of Aminopyrazoles via Ir‐Catalyzed C─H Borylation</title>
@@ -68,7 +80,7 @@
             <title>Effect of feed flow rate on hydrodynamics and local permeation in a zeolite membrane module for CO2/CH4 Separation: A 3D CFD Study</title>
             <link>https://doi.org/10.1016/j.cherd.2026.09.049</link>
             <pubDate>2026-09-29</pubDate>
-            <description>Adriano Rosa; Braulio Gutierrez Pimenta; Alysson Martins Almeida Silva. Process Safety and Environmental Protection, v. 234, 2026.</description>
+            <description>Adriano Rosa; Braulio Gutierrez Pimenta; Alysson Martins Almeida Silva. Chemical Engineering Research and Design, v. 234, 2026.</description>
         </item>
         <item>
             <title>Graphene Oxide-Silver Nanocomposite (GO-PEI-Ag): In Vitro Cytotoxicity Associated with Radiofrequency Ablation</title>
@@ -111,18 +123,6 @@
             <link>https://doi.org/10.5281/zenodo.22313229</link>
             <pubDate>2026-09-04</pubDate>
             <description>Gabriel Castro e Silva; Luana Maira Curvello Wutke; Ana Cristi Basile Dias; Fernanda Vasconcelos Almeida. Zenodo (CERN European Organization for Nuclear Research), 2026.</description>
-        </item>
-        <item>
-            <title>Structural Performance of Hybrid Fiber–Metal Laminates Reinforced With Natural and Synthetic Fibers: Tensile, Dynamic–Mechanical, and Residual Stress Behavior</title>
-            <link>https://doi.org/10.1002/pc.71575</link>
-            <pubDate>2026-09-02</pubDate>
-            <description>Vilson Dalla Libera; Alysson Martins Almeida Silva; Linconl Araujo Teixeira; Marielle da Silva Macedo; Sandra M. Luz. Polymer Composites, v. 47, n. 21, 2026.</description>
-        </item>
-        <item>
-            <title>Skin Histology of Pithecopus spp. and Modulation of Glutathione Status by the Antioxidant Tryptophyllin PaT-2</title>
-            <link>https://doi.org/10.3390/antiox15091087</link>
-            <pubDate>2026-08-29</pubDate>
-            <description>Flávia Geordana Damasceno Araújo; Henrique Loback Lopes de Araújo; Maria da Glória da Silva; João Bueno Nunes; João G. T. L. Resende; Fernanda L. Silva; Miguel Gomes Cardoso; Eder A. Barbosa; Andreanne G. Vasconcelos; Guilherme Dotto Brand; Tatiana Karla dos Santos Borges; Amílcar Sabino Damazo; Daniel C. Moreira; José Roberto S. A. Leite. Antioxidants, v. 15, n. 9, 2026.</description>
         </item>
     </channel>
 </rss>
