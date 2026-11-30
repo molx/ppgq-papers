@@ -5,10 +5,22 @@
         <link>https://github.com</link>
         <description>Feed de artigos cientificos</description>
         <item>
+            <title>Boosting 3D Printing for Manufacturing Electrophoresis Microchips: Advances, Challenges, and Future Directions</title>
+            <link>https://doi.org/10.1021/acs.analchem.6c04976</link>
+            <pubDate>2026-11-23</pubDate>
+            <description>Gerson F. Duarte‐Junior; Lucas C. Duarte; Cyro L. S. Chagas; José A. F. da Silva; Dosil Pereira de Jesus; Wendell K. T. Coltro. Analytical Chemistry, 2026.</description>
+        </item>
+        <item>
             <title>Pregabalin + hydroxyl radical in water: Gaussian outputs and analysis scripts</title>
             <link>https://doi.org/10.5281/zenodo.24394513</link>
             <pubDate>2026-11-20</pubDate>
             <description>Leonardo C. T. de Oliveira; Mateus Rodrigues Barbosa; Flávio O. Sanches-Neto; Pedro Henrique Ferreira Matias; Heibbe C. B. de Oliveira; Daniel F. S. Machado. Zenodo (CERN European Organization for Nuclear Research), 2026.</description>
+        </item>
+        <item>
+            <title>Unraveling drug use patterns and socioeconomic associations in the Brazilian Federal District through wastewater-based epidemiology and chemometrics</title>
+            <link>https://doi.org/10.1016/j.microc.2026.120350</link>
+            <pubDate>2026-11-19</pubDate>
+            <description>Antonio Pedro N. Guimarães; Anne S. de Almeida; Hadassa de Souza Ramos Pontes Moura; Luiz Eduardo T. Gomes; Jez Wilian B. Braga; Fernando F. Sodré. Microchemical Journal, v. 231, 2026.</description>
         </item>
         <item>
             <title>UHPLC‐DAD‐HRMS 2 Characterization of Novel Dihydrochalcone Conjugates From the Antiviral Mansoa hirsuta Extracts: Diagnostic Fragmentation Pathways and Dereplication of Oligomeric Polyphenols</title>
@@ -44,13 +56,13 @@
             <title>Regioselective Diversification of Aminopyrazoles via Ir‐Catalyzed C─H Borylation</title>
             <link>https://doi.org/10.1002/adsc.70689</link>
             <pubDate>2026-10-19</pubDate>
-            <description>Jay Samuel Wright; Felipe M. Nogueira; Andrew C. Hones; Mingyan Ding; Mark A. Fox; Wender Alves da Silva; Angelo H. de Lira Machado; Alpay Dermenci; David C. Blakemore; Patrick G. Steel. Advanced Synthesis &amp; Catalysis, v. 368, n. 21, 2026.</description>
+            <description>Jay Samuel Wright; Felipe Marques Nogueira; Andrew C. Hones; Mingyan Ding; Mark A. Fox; Wender Alves da Silva; Angelo H. de Lira Machado; Alpay Dermenci; David C. Blakemore; Patrick G. Steel. Advanced Synthesis &amp; Catalysis, v. 368, n. 21, 2026.</description>
         </item>
         <item>
             <title>Asymmetric ZrSSe Janus monolayers: A first-principles insight into electronic structure and solar cell efficiency</title>
             <link>https://doi.org/10.1016/j.cocom.2026.e01478</link>
             <pubDate>2026-10-10</pubDate>
-            <description>Muhammad Irfan; Bill D. Aparicio-Huacarpuma; Alysson M.A. Silva; L.A. Ribeiro; Alexandre Cavalheiro Dias. Computational Condensed Matter, v. 49, 2026.</description>
+            <description>Muhammad Irfan; Bill D. Aparicio-Huacarpuma; Alysson M.A. Silva; Luiz Antônio Ribeiro; Alexandre Cavalheiro Dias. Computational Condensed Matter, v. 49, 2026.</description>
         </item>
         <item>
             <title>Surfactant-free microwave-assisted hydrothermal synthesis of highly crystalline CeO2 nanoparticles</title>
@@ -98,7 +110,7 @@
             <title>Non-fluorescent benzothiadiazole probe with protein-triggered turn-on fluorescence for imaging SARS-CoV-2 spike protein in biological systems</title>
             <link>https://doi.org/10.1016/j.bioorg.2026.110557</link>
             <pubDate>2026-09-22</pubDate>
-            <description>Brenno A.D. Neto; Alberto A. R. Mota; Hannah P. Mota-Araujo; Lilian C. Colodeti; Isalira Peroba Ramos; Erick F. Santos-Rodrigues; Ketley Oliveira-Santos; José R. Correa; Ana Beatriz Walter‐Nuno; Luana Lemos Reis; Daniel Francisco Scalabrini; Lúcio R. Vieira; Cláudia Pinto Figueiredo. Bioorganic Chemistry, v. 183, 2026.</description>
+            <description>Brenno A.D. Neto; Alberto A. R. Mota; Hannah P. Mota-Araujo; Lilian C. Colodeti; Isalira Peroba Ramos; Erick F. Santos-Rodrigues; Ketley Oliveira-Santos; José Raimundo Corrêa; Ana Beatriz Walter‐Nuno; Luana Lemos Reis; Daniel Francisco Scalabrini; Lúcio R. Vieira; Cláudia Pinto Figueiredo. Bioorganic Chemistry, v. 183, 2026.</description>
         </item>
         <item>
             <title>Snake–MorphoHydraulic: A target-driven workflow for synthetic digital rock generation and morphohydraulic characterization</title>
@@ -111,18 +123,6 @@
             <link>https://doi.org/10.1016/j.surfin.2026.110557</link>
             <pubDate>2026-09-09</pubDate>
             <description>Bill D. Aparicio-Huacarpuma; Teldo A. S. Pereira; M. V. Miloševıć; Alysson Martins Almeida Silva; Alexandre Cavalheiro Dias; Luiz Antônio Ribeiro. Surfaces and Interfaces, v. 98, 2026.</description>
-        </item>
-        <item>
-            <title>Molecular modeling and quantum chemical calculation study of derived peptides from a Bowman-Birk inhibitor in complexes with trypsin</title>
-            <link>https://doi.org/10.1007/s00894-026-06931-0</link>
-            <pubDate>2026-09-05</pubDate>
-            <description>Luiz Felipe M. A. Benicio; Érica C. M. Nascimento; Sônia Maria de Freitas; João B. L. Martins. Journal of Molecular Modeling, v. 32, n. 10, 2026.</description>
-        </item>
-        <item>
-            <title>Determinação colorimétrica de canabinoides em óleo medicinal utilizando análise RGB por smartphone</title>
-            <link>https://doi.org/10.5281/zenodo.22313229</link>
-            <pubDate>2026-09-04</pubDate>
-            <description>Gabriel Castro e Silva; Luana Maira Curvello Wutke; Ana Cristi Basile Dias; Fernanda Vasconcelos Almeida. Zenodo (CERN European Organization for Nuclear Research), 2026.</description>
         </item>
     </channel>
 </rss>
