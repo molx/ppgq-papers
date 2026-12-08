@@ -5,6 +5,18 @@
         <link>https://github.com</link>
         <description>Feed de artigos cientificos</description>
         <item>
+            <title>Silver nanoparticle-modified laser-induced graphene electrodes for sensitive voltammetric determination of vitamin D3 in pharmaceutical formulations</title>
+            <link>https://doi.org/10.1016/j.jelechem.2026.120842</link>
+            <pubDate>2026-12-04</pubDate>
+            <description>Franklin W. M. das Chagas; Jurandir Rodrigues de Souza; Camila de Lima Ribeiro; Mariana L.I. Sado; Alysson M.A. Silva; S.W. da Silva; Leonardo G. Paterno. Journal of Electroanalytical Chemistry, v. 1025, 2026.</description>
+        </item>
+        <item>
+            <title>Surface Chemistry of Nitrogen-Doped Carbon Dots Shapes Species-Dependent Plant Responses</title>
+            <link>https://doi.org/10.1021/acsagscitech.6c00407</link>
+            <pubDate>2026-12-01</pubDate>
+            <description>Atailson Oliveira da Silva; Antônio J. D. Cogo; Marcos Antonio F. O. Leite; Daniel B. Zandonadi; Mirella Pupo Santos; Juscimar da Silva; Ahmed Subrati; Kaline Amaral Wanderley; Sergio Enrique Moya; Marcelo Henrique Sousa. ACS Agricultural Science &amp; Technology, 2026.</description>
+        </item>
+        <item>
             <title>Boosting 3D Printing for Manufacturing Electrophoresis Microchips: Advances, Challenges, and Future Directions</title>
             <link>https://doi.org/10.1021/acs.analchem.6c04976</link>
             <pubDate>2026-11-23</pubDate>
@@ -111,18 +123,6 @@
             <link>https://doi.org/10.1016/j.bioorg.2026.110557</link>
             <pubDate>2026-09-22</pubDate>
             <description>Brenno A.D. Neto; Alberto A. R. Mota; Hannah P. Mota-Araujo; Lilian C. Colodeti; Isalira Peroba Ramos; Erick F. Santos-Rodrigues; Ketley Oliveira-Santos; José Raimundo Corrêa; Ana Beatriz Walter‐Nuno; Luana Lemos Reis; Daniel Francisco Scalabrini; Lúcio R. Vieira; Cláudia Pinto Figueiredo. Bioorganic Chemistry, v. 183, 2026.</description>
-        </item>
-        <item>
-            <title>Snake–MorphoHydraulic: A target-driven workflow for synthetic digital rock generation and morphohydraulic characterization</title>
-            <link>https://doi.org/10.1016/j.advwatres.2026.105489</link>
-            <pubDate>2026-09-14</pubDate>
-            <description>R. M. Tromer; Israel da Silva Oliveira; Alysson Martins Almeida Silva; Santosh Kumar Tiwari; Paola Ferreira Barbosa; Roberto Ventura Santos; Luiz Antônio Ribeiro. Advances in Water Resources, v. 218, 2026.</description>
-        </item>
-        <item>
-            <title>Light-harvesting efficiency and excitonic properties of a two-dimensional Zr2CO2/SiS2 heterobilayer</title>
-            <link>https://doi.org/10.1016/j.surfin.2026.110557</link>
-            <pubDate>2026-09-09</pubDate>
-            <description>Bill D. Aparicio-Huacarpuma; Teldo A. S. Pereira; M. V. Miloševıć; Alysson Martins Almeida Silva; Alexandre Cavalheiro Dias; Luiz Antônio Ribeiro. Surfaces and Interfaces, v. 98, 2026.</description>
         </item>
     </channel>
 </rss>
